@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WTF</title>
+  <style>
+    body {
+      background: #121212;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #1f80ff;
+      color: white;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #0066ff;
+    }
+  </style>
+</head>
+
+<body>
+  <button id="go">OR IT ISN'T?</button>
+  <h1>HERE?</h1>
+
+  <script>
+
+    document.getElementById('go').addEventListener('click', () => {
+      window.location.href = 'itis.html';
+    });
+  </script>
+</body>
+
+</html>
